@@ -1,0 +1,619 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2c32236d-f97c-4ca9-8d2f-b36966714ec5")
+	(paper "A1")
+	(lib_symbols)
+	(junction
+		(at 237.49 212.09)
+		(diameter 5.08)
+		(color 0 0 0 0)
+		(uuid "0624555d-a964-49ad-8f2e-7b94e8946977")
+	)
+	(junction
+		(at 119.38 228.6)
+		(diameter 5.08)
+		(color 0 0 0 0)
+		(uuid "e4aa8a19-954f-47a1-a76e-88ac19f7e31e")
+	)
+	(wire
+		(pts
+			(xy 309.88 420.37) (xy 279.4 420.37)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 1 255 38 1)
+		)
+		(uuid "27be5cac-3c07-4627-9134-901a7ce25065")
+	)
+	(wire
+		(pts
+			(xy 515.62 367.03) (xy 596.9 367.03)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 5 232 255 1)
+		)
+		(uuid "5e24d37c-08a9-4ced-bba6-d1a7f7e32232")
+	)
+	(wire
+		(pts
+			(xy 353.06 255.27) (xy 353.06 228.6)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 0 45 255 1)
+		)
+		(uuid "6732c522-21dc-49b7-ad83-375a0ec5e785")
+	)
+	(wire
+		(pts
+			(xy 762 182.88) (xy 762 250.19)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 255 158 4 1)
+		)
+		(uuid "6b5c7ad8-7e15-4299-a622-cc747fdf661d")
+	)
+	(wire
+		(pts
+			(xy 237.49 182.88) (xy 237.49 212.09)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "8c4aba22-4007-49ec-8d84-ac88823221ce")
+	)
+	(wire
+		(pts
+			(xy 119.38 182.88) (xy 119.38 228.6)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 0 45 255 1)
+		)
+		(uuid "9a50b576-d62d-433b-971e-c3819ee8d582")
+	)
+	(wire
+		(pts
+			(xy 515.62 394.97) (xy 596.9 394.97)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 5 232 255 1)
+		)
+		(uuid "9cb41444-810b-4de5-95a4-b522206741f4")
+	)
+	(wire
+		(pts
+			(xy 119.38 228.6) (xy 119.38 243.84)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 0 45 255 1)
+		)
+		(uuid "ae39a41b-09bc-46dc-b7e7-06c7329d5e8d")
+	)
+	(wire
+		(pts
+			(xy 515.62 425.45) (xy 596.9 425.45)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 5 232 255 1)
+		)
+		(uuid "b04aae35-90fa-45bd-95d1-67533a97f97d")
+	)
+	(wire
+		(pts
+			(xy 430.53 182.88) (xy 430.53 255.27)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 248 255 13 1)
+		)
+		(uuid "b38c8555-4ca4-4f3e-8a50-4e3215c9ee44")
+	)
+	(wire
+		(pts
+			(xy 393.7 255.27) (xy 393.7 212.09)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "b65d534c-55c3-4e8b-92d8-b54d06e55a68")
+	)
+	(wire
+		(pts
+			(xy 515.62 340.36) (xy 596.9 340.36)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 5 232 255 1)
+		)
+		(uuid "b96cdc95-0948-4399-a52d-7a8e50dbdcfa")
+	)
+	(wire
+		(pts
+			(xy 393.7 212.09) (xy 237.49 212.09)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "bd28bc1c-dc7d-4b79-b94e-f76173ae4b71")
+	)
+	(wire
+		(pts
+			(xy 353.06 228.6) (xy 119.38 228.6)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 0 45 255 1)
+		)
+		(uuid "da54291e-6535-422a-81ef-c297ea524e3e")
+	)
+	(wire
+		(pts
+			(xy 237.49 212.09) (xy 237.49 243.84)
+		)
+		(stroke
+			(width 2.54)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "dcb485b4-85fb-459a-9bd2-e06975ae0276")
+	)
+	(sheet
+		(at 15.24 12.7)
+		(size 812.8 170.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "588be983-39e5-41fc-9d64-426228cf3338")
+		(property "Sheetname" "Power"
+			(at 14.5284 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 828.6246 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V3P3" output
+			(at 430.53 182.88 270)
+			(uuid "1e5f3ee1-17e6-413b-b13b-384624295bac")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 248 255 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V5N0" output
+			(at 119.38 182.88 270)
+			(uuid "fcf0109a-4ec8-4ff3-93cf-91cfcf6f5e23")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 5 84 255 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V5P0" output
+			(at 237.49 182.88 270)
+			(uuid "6a971f40-5123-4b2b-a0f5-e01572346189")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 0 8 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBOOST" output
+			(at 762 182.88 270)
+			(uuid "586a983c-534a-4fe8-aec6-4260104b35c9")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 167 2 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "EEG_acq_board"
+				(path "/2c32236d-f97c-4ca9-8d2f-b36966714ec5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 255.27)
+		(size 205.74 199.39)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8007e25f-af2e-40eb-8113-57cd34168bec")
+		(property "Sheetname" "ADC"
+			(at 309.88 254.5584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ADC.kicad_sch"
+			(at 309.88 455.2446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AFEOUT" input
+			(at 309.88 420.37 180)
+			(uuid "c052f87e-73dd-4fe0-b993-34172fa0cba4")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 5 255 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V5N0" input
+			(at 353.06 255.27 90)
+			(uuid "df078b4d-de15-4bdc-9d02-c2ccc501ed06")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 26 255 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V5P0" input
+			(at 393.7 255.27 90)
+			(uuid "23342197-8c41-481c-ba67-58b38c780ddd")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 0 1 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "VP3P" input
+			(at 430.53 255.27 90)
+			(uuid "5ce702d6-f8e3-44c0-8842-dafcc9379566")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 255 16 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPIDOUT" output
+			(at 515.62 425.45 0)
+			(uuid "aefcaea1-1bb5-483c-bc42-f3c88a682ba1")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 6 255 250 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPISCLK" input
+			(at 515.62 367.03 0)
+			(uuid "3302826d-68d6-4197-80b8-a418707d9a74")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 255 247 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPICONVST" input
+			(at 515.62 394.97 0)
+			(uuid "9b331b05-3922-4ec9-b769-4891a39e3d0e")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 3 244 255 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPICS" input
+			(at 515.62 340.36 0)
+			(uuid "5802bbbc-75df-465f-97ef-933293037963")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 255 246 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "EEG_acq_board"
+				(path "/2c32236d-f97c-4ca9-8d2f-b36966714ec5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 243.84)
+		(size 201.93 205.74)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "996dfb02-8773-4856-acca-38777b17b3eb")
+		(property "Sheetname" "AFE"
+			(at 77.47 243.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AFE.kicad_sch"
+			(at 77.47 450.1646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V5P0" input
+			(at 237.49 243.84 90)
+			(uuid "000f66d5-3dac-4292-b21f-e31c32c26f84")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 0 3 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V5N0" input
+			(at 119.38 243.84 90)
+			(uuid "cb6be47e-8b29-4d29-807e-5926996a9c44")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 6 0 255 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "AFEOUT" output
+			(at 279.4 420.37 0)
+			(uuid "1bffddfb-6687-4521-be32-c2e40a6ead89")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 11 255 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "EEG_acq_board"
+				(path "/2c32236d-f97c-4ca9-8d2f-b36966714ec5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 596.9 250.19)
+		(size 190.5 204.47)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cfdc3f40-4994-4ea1-8ffe-72fa9947dd22")
+		(property "Sheetname" "Digital"
+			(at 596.1884 454.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Digital.kicad_sch"
+			(at 787.9846 454.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBOOST" input
+			(at 762 250.19 90)
+			(uuid "bafd6ec1-46fe-45e3-89b7-79a9560003f0")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 255 164 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPICS" output
+			(at 596.9 340.36 180)
+			(uuid "1be56820-f721-4e56-90c7-4c2cb7401b17")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 244 255 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPISCLK" output
+			(at 596.9 367.03 180)
+			(uuid "f3dc3601-f066-437a-89a2-73603a175c36")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 254 255 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPICONVST" output
+			(at 596.9 394.97 180)
+			(uuid "26dbffce-ef18-4e7e-b5b2-a6fd6b0e3b31")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 0 238 255 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPIDOUT" input
+			(at 596.9 425.45 180)
+			(uuid "f2c082c9-d1b5-4a2f-a958-24126f678f6f")
+			(effects
+				(font
+					(size 12.7 12.7)
+					(thickness 2.54)
+					(bold yes)
+					(color 1 255 252 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "EEG_acq_board"
+				(path "/2c32236d-f97c-4ca9-8d2f-b36966714ec5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
