@@ -36,9 +36,6 @@ Full-chain AC sweep (60 dB passband, 0.5–100 Hz, notch at 60 Hz) and transient
 | 20–80 Hz | ~2.0–2.3 V p-p | flat |
 | 200 Hz | ~1.0 V p-p | above the LPF cutoff |
 | DC bias | 1.62–1.66 V | target 1.67 V |
-
-The breadboard notch sat at ~50 Hz because of substitute resistors; the bench work also showed the notch resistors should be 51 kΩ rather than the 56 kΩ in the schematics.
-
 ## Board design notes
 
 - 2-layer, 90 × 70 mm, single unbroken ground plane; placement runs AFE → ADC → digital → switching power to keep switching noise away from µV-level signals.
