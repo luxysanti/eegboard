@@ -21,7 +21,7 @@ Total gain is 1000, with the output centered in the ADC's 0–3.3 V range. A rig
 
 ![Full-chain LTspice schematic](docs/images/full-chain-schematic.png)
 
-Full-chain AC sweep (60 dB passband, 0.5–100 Hz, notch at 60 Hz) and transient response (10 µV input → ~20 mV p-p output around the 1.67 V bias):
+Full chain AC sweep (60 dB passband, 0.5–100 Hz, notch at 60 Hz) and transient response (10 µV input → ~20 mV p-p output around the 1.67 V bias):
 
 ![AC sweep](docs/images/full-chain-ac-sweep.png)
 ![Transient](docs/images/full-chain-transient.png)
